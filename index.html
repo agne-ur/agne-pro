@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agne — Shopify Developer</title>
-    <meta name="description" content="Shopify developer with 5 years of theme development experience and 9+ years in marketing & sales. I build stores that look great and convert.">
-    <meta property="og:title" content="Agne — Shopify Developer">
-    <meta property="og:description" content="I build Shopify stores that sell. 5 years of custom theme experience, 9+ years in marketing & sales.">
+    <title>Agne Urbaityte — Shopify &amp; Full-Stack Engineer</title>
+    <meta name="description" content="Front-end and full-stack engineer with 6+ years in development and 5+ years on Shopify, plus 9+ years in marketing and sales. Custom Shopify stores that convert, and Breef, my own Shopify app with AI insights.">
+    <meta property="og:title" content="Agne Urbaityte — Shopify &amp; Full-Stack Engineer">
+    <meta property="og:description" content="I build Shopify stores that sell. 6+ years in development, 5+ on Shopify, 9+ years in marketing and sales. Builder of Breef.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://agne.pro">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Agne — Shopify Developer">
-    <meta name="twitter:description" content="I build Shopify stores that sell. Custom themes, speed optimization, app development.">
+    <meta name="twitter:title" content="Agne Urbaityte — Shopify &amp; Full-Stack Engineer">
+    <meta name="twitter:description" content="I build Shopify stores that sell. Custom themes, speed optimization, Shopify apps with AI.">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -90,6 +90,20 @@
         .testimonial-author { font-size: 0.8rem; color: var(--text-muted); }
         .testimonial-author strong { color: var(--text); font-weight: 500; }
 
+        .breef { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: start; background: var(--bg-card); border: 1px solid var(--border); border-radius: 20px; padding: 3.5rem; }
+        .breef .section-desc { margin-bottom: 2rem; }
+        .breef-points { display: flex; flex-direction: column; gap: 1rem; }
+        .breef-point { padding: 1.25rem 1.5rem; border: 1px solid var(--border); border-radius: 14px; background: var(--bg); }
+        .breef-point h3 { font-family: var(--serif); font-weight: 400; font-size: 1.1rem; margin-bottom: 0.35rem; }
+        .breef-point p { color: var(--text-muted); font-size: 0.88rem; line-height: 1.6; font-weight: 300; }
+        .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; }
+        .tag { font-size: 0.78rem; color: var(--text-muted); border: 1px solid var(--border-hover); border-radius: 100px; padding: 0.3rem 0.8rem; }
+        .hero-link { margin-top: 1.75rem; font-size: 0.9rem; color: var(--text-muted); animation: fadeInUp 0.8s ease 0.4s both; }
+        .hero-link a { color: var(--accent); text-decoration: none; }
+        .hero-link a:hover { text-decoration: underline; }
+        .hire-bar { margin-top: 2rem; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; flex-wrap: wrap; padding: 1.1rem 1.25rem 1.1rem 1.5rem; border: 1px solid rgba(200,255,115,0.25); background: var(--accent-dim); border-radius: 16px; animation: fadeInUp 0.8s ease 0.4s both; }
+        .hire-bar strong { display: block; font-weight: 500; font-size: 1rem; }
+        .hire-bar span { color: var(--text-muted); font-size: 0.85rem; font-weight: 300; }
         .cta-section { text-align: center; padding: 8rem 2rem; }
         .cta-section .section-title { margin-bottom: 1rem; }
         .cta-section .section-desc { margin: 0 auto 2.5rem; text-align: center; }
@@ -117,6 +131,7 @@
             .nav-links a:not(.nav-cta) { display: none; }
             .hero { padding: 7rem 1.25rem 3rem; }
             .hero-stats { gap: 2rem; flex-wrap: wrap; }
+            .breef { grid-template-columns: 1fr; padding: 2rem 1.5rem; gap: 2rem; }
             .portfolio-grid, .services-grid, .proof-grid, .testimonials-grid { grid-template-columns: 1fr; }
             .portfolio-card.featured { grid-column: span 1; }
             .portfolio-card.featured .portfolio-img { aspect-ratio: 16/10; }
@@ -135,6 +150,7 @@
         <a href="#" class="nav-logo">agne<span>.</span>pro</a>
         <div class="nav-links">
             <a href="#work">Work</a>
+            <a href="#breef">Breef</a>
             <a href="#services">Services</a>
             <a href="#contact" class="nav-cta">Get in touch</a>
         </div>
@@ -143,20 +159,24 @@
     <section class="hero">
         <div class="hero-badge">Available for new projects</div>
         <h1>I build Shopify<br>stores that <em>sell</em></h1>
-        <p class="hero-sub">Shopify developer with 5 years of custom theme experience — and 9+ years in marketing & sales. I don't just make your store look good. I make it convert.</p>
+        <p class="hero-sub">Front-end and full-stack engineer, 5+ years building custom Shopify stores for DTC brands, and 9+ years in marketing &amp; sales before that. I don't just make your store look good. I make it convert.</p>
         <div class="hero-stats">
             <div class="hero-stat">
                 <span class="hero-stat-number">6+</span>
                 <span class="hero-stat-label">Years in development</span>
             </div>
             <div class="hero-stat">
-                <span class="hero-stat-number">5</span>
+                <span class="hero-stat-number">5+</span>
                 <span class="hero-stat-label">Years Shopify</span>
             </div>
             <div class="hero-stat">
                 <span class="hero-stat-number">5★</span>
                 <span class="hero-stat-label">Fiverr Vetted Pro</span>
             </div>
+        </div>
+        <div class="hire-bar">
+            <div><strong>Hiring an engineer for your team?</strong><span>Front-end &amp; full-stack · React, TypeScript, Node.js · Open to remote roles</span></div>
+            <a href="/engineer/" class="btn btn-primary btn-sm">See my engineering profile →</a>
         </div>
     </section>
 
@@ -203,6 +223,23 @@
         </div>
     </section>
 
+    <section id="breef">
+        <div class="breef reveal">
+            <div>
+                <span class="section-label">My own product</span>
+                <h2 class="section-title">Breef: true daily profit for Shopify stores</h2>
+                <p class="section-desc">I designed, built and run Breef end to end. It connects a Shopify store with Meta and Google Ads, works out the real profit after product costs, fees, refunds and ad spend, and sends the owner a short daily brief by email, Slack or Telegram.</p>
+                <div class="tags"><span class="tag">Node.js</span><span class="tag">React Router (Remix)</span><span class="tag">PostgreSQL + Prisma</span><span class="tag">Shopify GraphQL &amp; Billing APIs</span><span class="tag">Claude API</span></div>
+                <a href="https://joinbreef.com" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Visit joinbreef.com ↗</a>
+            </div>
+            <div class="breef-points">
+                <div class="breef-point"><h3>AI you can trust</h3><p>All profit math runs in code. The Claude API only explains the numbers and suggests an action plan, and a check compares every figure against the data before anything is sent.</p></div>
+                <div class="breef-point"><h3>Real integrations</h3><p>Shopify plus Meta and Google Ads via OAuth with token refresh, delivered daily in each store's own time zone.</p></div>
+                <div class="breef-point"><h3>Shipped carefully</h3><p>TikTok Ads stays "coming soon" until it's reliable, instead of shipping it half-working. Real stores are testing Breef now.</p></div>
+            </div>
+        </div>
+    </section>
+
     <section id="services">
         <span class="section-label reveal">What I do</span>
         <h2 class="section-title reveal">Services</h2>
@@ -211,7 +248,7 @@
             <div class="service-card reveal"><div class="service-icon">🎨</div><h3>Custom Theme Development</h3><p>Bespoke Shopify themes built from the ground up. Pixel-perfect, brand-aligned, and optimized for conversion. No cookie-cutter templates.</p></div>
             <div class="service-card reveal"><div class="service-icon">✏️</div><h3>Theme Customization</h3><p>Need changes to your existing theme? From layout tweaks to adding new sections and features — I make your current theme work harder.</p></div>
             <div class="service-card reveal"><div class="service-icon">⚡</div><h3>Speed Optimization</h3><p>Slow stores kill conversions. I audit and optimize performance — faster load times, better Core Web Vitals, happier customers.</p></div>
-            <div class="service-card reveal"><div class="service-icon">📱</div><h3>Shopify App Development</h3><p>Custom Shopify apps built with Node.js, React, and the Shopify API. From private apps to public App Store submissions.</p></div>
+            <div class="service-card reveal"><div class="service-icon">📱</div><h3>Shopify App Development</h3><p>Custom Shopify apps built with Node.js, React and the Shopify API, including AI features with the Claude and OpenAI APIs. I build and run my own app, Breef.</p></div>
             <div class="service-card reveal"><div class="service-icon">🔧</div><h3>Bug Fixes & Support</h3><p>Broken layouts, JavaScript errors, mobile display issues — I diagnose and fix problems fast so your store runs smoothly.</p></div>
             <div class="service-card reveal"><div class="service-icon">📊</div><h3>Tracking & Integrations</h3><p>Meta Pixel, Google Analytics, conversion tracking, app integrations — set up correctly so your marketing data is accurate.</p></div>
         </div>
@@ -223,7 +260,7 @@
                 <p style="color:var(--text-muted);font-weight:300;max-width:540px;margin:0 auto">Most developers build what you ask for. I build what will actually grow your business — because I spent 9+ years in marketing and sales before writing my first line of code.</p>
             </div>
             <div class="proof-grid">
-                <div class="proof-item"><div class="proof-number">5 yrs</div><div class="proof-label">Building custom Shopify<br>themes from scratch</div></div>
+                <div class="proof-item"><div class="proof-number">5+ yrs</div><div class="proof-label">Building custom Shopify<br>themes from scratch</div></div>
                 <div class="proof-item"><div class="proof-number">9+ yrs</div><div class="proof-label">In marketing & sales —<br>I know what converts</div></div>
                 <div class="proof-item"><div class="proof-number">Full stack</div><div class="proof-label">React, Node, Liquid, JS<br>Frontend-focused</div></div>
             </div>
@@ -272,9 +309,10 @@
     </section>
 
     <footer>
-        <div class="footer-left">© 2026 Agne</div>
+        <div class="footer-left">© 2026 Agne Urbaityte</div>
         <div class="footer-links">
             <a href="mailto:hi@agne.pro">hi@agne.pro</a>
+            <a href="/engineer/">Engineering profile</a>
             <a href="https://linkedin.com/in/urbaityteagne/" target="_blank" rel="noopener">LinkedIn</a>
             <a href="https://www.fiverr.com/agne_ur?public_mode=true" target="_blank" rel="noopener">Fiverr</a>
         </div>
